@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Online visitor tour booking and inquiry form for Harar Jugol Heritage and Eco-Tourism Association.">
+  <meta name="author" content="Trainee Full Name">
+  <title>Book a Tour | Harar Jugol Web Portal</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body id="top">
+  <header>
+    <div class="brand-title">Harar Jugol Heritage &amp; Eco-Tourism Association (HJHETA)</div>
+    <nav aria-label="Main Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="heritage-sites.html">Heritage Sites</a></li>
+        <li><a href="tour-packages.html">Tour Packages</a></li>
+        <li><a href="book-tour.html" class="active">Book a Tour</a></li>
+        <li><a href="contact-about.html">About &amp; Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Book a Guided Heritage Tour</h1>
+    <p>
+      Complete the reservation inquiry form below. Our booking coordinator will confirm guide availability within 24 hours.
+    </p>
+
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Visitor Details</legend>
+
+        <div class="form-group">
+          <label for="full-name">Full Name (Required):</label>
+          <input type="text" id="full-name" name="full_name" placeholder="e.g., Abebe Kebede" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email-address">Email Address (Required):</label>
+          <input type="email" id="email-address" name="email_address" placeholder="visitor@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone-number">Phone / WhatsApp Number:</label>
+          <input type="tel" id="phone-number" name="phone_number" placeholder="+251 911 000 000">
+        </div>
+
+        <div class="form-group">
+          <label for="preferred-date">Preferred Tour Date (Required):</label>
+          <input type="date" id="preferred-date" name="preferred_date" required>
+        </div>
+
+        <div class="form-group">
+          <label for="group-size">Group Size (1 to 20 Visitors):</label>
+          <input type="number" id="group-size" name="group_size" min="1" max="20" value="2">
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Tour Preferences</legend>
+
+        <div class="form-group">
+          <label for="tour-package">Select Tour Package:</label>
+          <select id="tour-package" name="tour_package">
+            <option value="hj-101">HJ-101: Five Gates &amp; Alleyways Walk (1,500 ETB)</option>
+            <option value="hj-102">HJ-102: Harar Specialty Coffee Trail (1,800 ETB)</option>
+            <option value="hj-201">HJ-201: Complete Jugol Cultural Immersion (3,200 ETB)</option>
+            <option value="hj-202">HJ-202: Jugol &amp; Night Hyena Experience (3,900 ETB)</option>
+          </select>
+        </div>
+
+        <div class="form-group inline-group">
+          <p><strong>Preferred Guide Language:</strong></p>
+          <input type="radio" id="lang-amharic" name="guide_language" value="amharic">
+          <label for="lang-amharic">Amharic</label>
+
+          <input type="radio" id="lang-harari" name="guide_language" value="harari">
+          <label for="lang-harari">Harari</label>
+
+          <input type="radio" id="lang-english" name="guide_language" value="english" checked>
+          <label for="lang-english">English</label>
+
+          <input type="radio" id="lang-oromo" name="guide_language" value="afaan_oromo">
+          <label for="lang-oromo">Afaan Oromo</label>
+        </div>
+
+        <div class="form-group inline-group">
+          <p><strong>Optional Cultural Add-Ons:</strong></p>
+          <input type="checkbox" id="addon-coffee" name="addons" value="coffee_ceremony">
+          <label for="addon-coffee">Coffee Ceremony</label>
+
+          <input type="checkbox" id="addon-museum" name="addons" value="museum_entry">
+          <label for="addon-museum">Museum Entry</label>
+
+          <input type="checkbox" id="addon-transfer" name="addons" value="airport_transfer">
+          <label for="addon-transfer">Airport Transfer (Dire Dawa)</label>
+        </div>
+
+        <div class="form-group">
+          <label for="special-notes">Special Dietary, Walking Pace, or Accessibility Notes:</label>
+          <textarea id="special-notes" name="special_notes" rows="4" placeholder="Let us know about vegetarian meal requests, mobility preferences, or student group details..."></textarea>
+        </div>
+      </fieldset>
+
+      <div>
+        <button type="submit" class="btn">Submit Booking Request</button>
+        <button type="reset" class="btn btn-secondary">Clear Form</button>
+      </div>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Harar Jugol Heritage &amp; Eco-Tourism Association (HJHETA). All Rights Reserved.</p>
+    <p>Developed by Trainee Full Name | TVET Level I Web Development &amp; Database Administration</p>
+    <p><a href="#top">Back to Top &uarr;</a></p>
+  </footer>
+</body>
+</html>
